@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FGOアンケート</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <a href="index.html" class="logo">
+      <img src="img/63606068.png" alt="FGOロゴ">
+    </a>
+    <h1>あなたのFGOスタイルを教えてください！</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="download.html">興味がある方</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="survey">
+    <section>
+      <h2>FGOアンケートフォーム</h2>
+      <form action="#" method="post" id="survey-from">
+        <label for="name">ニックネーム：</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="favorite">推し英霊：</label><br>
+        <input type="text" id="favorite" name="favorite" placeholder="例：スカサハ"><br><br>
+
+        <label for="class">好きなクラス：</label><br>
+        <select id="class" name="class">
+          <option value="">選択してください</option>
+          <option value="セイバー">セイバー</option>
+          <option value="アーチャー">アーチャー</option>
+          <option value="ランサー">ランサー</option>
+          <option value="ライダー">ライダー</option>
+          <option value="キャスター">キャスター</option>
+          <option value="アサシン">アサシン</option>
+          <option value="バーサーカー">バーサーカー</option>
+          <option value="ルーラー">ルーラー</option>
+          <option value="アヴェンジャー">アヴェンジャー</option>
+          <option value="ムーンキャンサー">ムーンキャンサー</option>
+          <option value="フォーリナー">フォーリナー</option>
+          <option value="アルターエゴ">アルターエゴ</option>
+          <option value="プリテンダー">プリテンダー</option>
+          <option value="ビースト">ビースト</option>
+          <option value="シールダー">シールダー</option>
+        </select><br><br>
+
+        <label>プレイスタイル：</label><br>
+        <input type="radio" id="story" name="style" value="ストーリー重視">
+        <label for="story">ストーリー重視</label><br>
+        <input type="radio" id="battle" name="style" value="バトル重視">
+        <label for="battle">バトル重視</label><br>
+        <input type="radio" id="collection" name="style" value="英霊収集重視">
+        <label for="collection">英霊収集重視</label><br><br>
+
+        <label for="comment">FGOへの一言：</label><br>
+        <textarea id="comment" name="comment" rows="4" cols="40" placeholder="例：いつも感動をありがとう！"></textarea><br><br>
+
+        <button type="submit">送信する</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="final">
+    <a href="index.html">
+      <img src="img/63606068.png" alt="FGOロゴ">
+    </a>
+    <nav>
+      <ul>
+        <li><a href="https://x.com/fgoproject">公式X</a></li>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="download.html">興味がある方</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>

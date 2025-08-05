@@ -1,0 +1,194 @@
+@charset "utf-8";
+
+header.hero{
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #1f1f1f;
+    color: white;
+}
+.logo img{
+        display: block;
+        height: 60px;
+}
+nav ul{
+        display: flex;
+        gap: 30px;
+        list-style: none;
+        padding: 0;
+}
+nav a{
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+}
+nav a:hover{
+    color: #00bfff;
+    text-decoration: underline;
+}
+section.demo{
+    color: grey;
+    display: flex;
+    text-align: center;
+    background-image: url(../img/1328740.png);
+    background-size: cover;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 20px;
+    color: white;
+}
+main.intro{
+    padding: 40px;
+}
+main.intro ul{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+}
+main.intro li{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+footer.final{
+    background-color: #1f1f1f;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+footer nav ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+footer nav a{
+    color: white;
+    text-decoration: none;
+}
+footer nav a:hover{
+    color: #00bfff;
+}
+.servants-section{
+    padding: 40px;
+}
+.servants-card{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+/* アンケートページ専用スタイル */
+main.survey {
+  padding: 40px;
+  background-color: #f0f4ff;
+  font-family: "Arial", sans-serif;
+}
+
+main.survey section {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+main.survey h2 {
+  text-align: center;
+  color: #1f1f1f;
+  margin-bottom: 30px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+form input[type="text"],
+form select,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+form input[type="radio"] {
+  margin-right: 8px;
+}
+
+form button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #005fa3;
+}
+
+/* 共通レイアウト */
+body{
+    margin: 0;
+    font-family: "Arial", sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/*dawnloadのCSS*/
+.download-page {
+  background-color: #f5f5f5;
+  font-family: "Segoe UI", sans-serif;
+  text-align: center;
+  padding-top: 100px;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.download-title {
+  color: #333;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.download-message {
+  font-size: 1.2em;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.download-button {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+.download-button:hover {
+  text-decoration: underline;
+  color: #0056b3;
+}
